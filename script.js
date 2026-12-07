@@ -1,0 +1,1 @@
+function showMessage(event){event.preventDefault();alert('Thank you! This is a demo form. No message has been sent or saved.');event.target.reset();return false;}
